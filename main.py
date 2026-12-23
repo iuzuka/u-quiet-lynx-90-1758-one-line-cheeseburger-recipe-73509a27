@@ -12,8 +12,9 @@ it stays soft but does not go soggy; the patty is thin and weighed
 the pan, not after; the American cheese melts on the hot patty, not
 on the bun; and the sharp things — ketchup, mustard, diced onion,
 exactly two pickles — are stacked where every bite gets some. The
-wrap at the end is the quiet trick: one minute of steam marries bun,
-cheese and sauce into the thing you remember. The gate below protects
+wrap at the end is the quiet trick: a brief steam marries bun,
+cheese and sauce into the thing you remember, so it is eaten hot
+before that steam softens the toast. The gate below protects
 that sequence. It checks the length and the single-line shape before
 anything is written, then reads the file back byte for byte, so the
 recipe lands exactly as written, hot.
